@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "namaskar"
+version = "0.1.0"
+description = "Seats.aero flight intelligence agents"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.111.0",
+    "httpx>=0.28.0",
+    "python-dotenv>=1.2.0",
+    "rich>=15.0.0",
+    "click>=8.0.0",
+]
+
+[project.scripts]
+namaskar = "namaskar.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
